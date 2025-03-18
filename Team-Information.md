@@ -1,4 +1,4 @@
-## TEAM NO. 09 
+# Student Details
 | Roll No. | Name | USN | Mobile no. | Email-ID |
 |----------|----------|----------|----------|----------|
 | 308 | Namitha | 01FE24BCS161 | +91-8123841289 | 01fe24bcs161@kletech.ac.in |
