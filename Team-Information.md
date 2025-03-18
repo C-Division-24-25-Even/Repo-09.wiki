@@ -1,4 +1,4 @@
-# Student Details
+# Team Members 
 | Roll No. | Name | USN | Mobile no. | Email-ID |
 |----------|----------|----------|----------|----------|
 | 308 | Namitha Muttinagoudru | 01FE24BCS161 | +91-8123841289 | 01fe24bcs161@kletech.ac.in |
