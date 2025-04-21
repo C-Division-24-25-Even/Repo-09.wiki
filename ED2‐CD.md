@@ -37,7 +37,7 @@ sl. no | Functions from User Perspective | Functions from designer Perspective
 |Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4|
 |-----------|--------------|---------|---------|---------|--------|
 |1 | Box sensing and alignment |![image](https://github.com/user-attachments/assets/821de890-fb71-4283-8d11-ee867eadd9b6)|![image](https://github.com/user-attachments/assets/6c5e7eee-31d3-4d63-90cc-c5fe1824a3be)|![image](https://github.com/user-attachments/assets/ef85b0e8-6858-4ea6-92e7-8bc99cc4ea89)|![image](https://github.com/user-attachments/assets/dbe8fd40-bc41-48d1-b036-fdacc458db1d)|
-|2 | Stacking And Destacking |  |  |  | 
+|2 | Stacking And Destacking |![image](https://github.com/user-attachments/assets/da7998c4-d815-415c-9dbf-a27c96002d91)|![image](https://github.com/user-attachments/assets/15434f1b-e1ae-4698-b001-703c2e1c03d2)|![image](https://github.com/user-attachments/assets/19918c55-b424-455e-bfaa-127f1da7f4b5)|![image](https://github.com/user-attachments/assets/140a28e7-56f4-499d-ae70-20c21521caad)| 
 |3 | Stop and Move Operation |  |  |  | 
 |4 | Speed Adjustment |  |  |  | 
 |5 | Holding System |  |  |  |  
