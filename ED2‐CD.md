@@ -34,14 +34,14 @@ sl. no | Functions from User Perspective | Functions from designer Perspective
 |Activity - 3 : Morphological Chart|
 |----------------------------------|
 
-Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
--- | -- | -- | -- | -- | --
-1 | Box sensing and alignment |  |  |  | 
-2 | Stacking And Destacking |  |  |  | 
-3 | Stop and Move Operation |  |  |  | 
-4 | Speed Adjustment |  |  |  | 
-5 | Holding System |  |  |  |  
-6 | Notify the Start/Stop of the Machine |  |  |  | 
+|Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4|
+|-----------|--------------|---------|---------|---------|--------|
+|1 | Box sensing and alignment |![image](https://github.com/user-attachments/assets/821de890-fb71-4283-8d11-ee867eadd9b6)|![image](https://github.com/user-attachments/assets/6c5e7eee-31d3-4d63-90cc-c5fe1824a3be)|![image](https://github.com/user-attachments/assets/ef85b0e8-6858-4ea6-92e7-8bc99cc4ea89)|![image](https://github.com/user-attachments/assets/dbe8fd40-bc41-48d1-b036-fdacc458db1d)|
+|2 | Stacking And Destacking |  |  |  | 
+|3 | Stop and Move Operation |  |  |  | 
+|4 | Speed Adjustment |  |  |  | 
+|5 | Holding System |  |  |  |  
+|6 | Notify the Start/Stop of the Machine |  |  |  | 
 
 
 
