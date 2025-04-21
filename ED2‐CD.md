@@ -36,12 +36,12 @@ sl. no | Functions from User Perspective | Functions from designer Perspective
 
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 -- | -- | -- | -- | -- | --
-1 | Box sensing and alignment | cameras | Infrared Sensor | Vertical Chain Conveyor | weight sensors
-2 | Stacking And Destacking | belt conveyors | Box Stacker | Lifting arm | Wooden Bars
-3 | Stop and Move Operation | VFD'S | mechanical stoppers | Friction Pads | Mechanical Pusher
-4 | Speed Adjustment | stepper motors | servo motor control | load sensors | BLDC Motors
-5 | Holding System | Holder(spring) | clamps | rails | friction rollers
-6 | Notify the Start/Stop of the Machine | display system | indicator lights | beep sound | voice announcement
+1 | Box sensing and alignment |  |  |  | 
+2 | Stacking And Destacking |  |  |  | 
+3 | Stop and Move Operation |  |  |  | 
+4 | Speed Adjustment |  |  |  | 
+5 | Holding System |  |  |  |  
+6 | Notify the Start/Stop of the Machine |  |  |  | 
 
 
 
