@@ -24,3 +24,5 @@
 
 ## Torque
 5.16kg-cm
+
+# Emboided energy
