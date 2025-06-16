@@ -54,9 +54,9 @@
  for 2 pcs Embedded energy=6.7286kJx2 = 13.4573kj
 
 ## part 21
- Volume26 cm³
- mass: 26 cm³*1.19g/cm³= 30.94g=0.0309kg
- Embedded energy:0.0309kg x 1800kj/kg= 55.692kJ
+ Volume396 cm³
+ mass: 396 cm³*1.19g/cm³= 471.24g=0.471kg
+ Embedded energy:0.471kg x 250kj/kg= 117.81kJ
 
 ## part 22
  Volume:12.626 cm³
@@ -77,9 +77,9 @@
  for 2 pcs Embedded energy=16.2235kJx2 = 32.4470kj
 
 ## part 6
- Volume:53.974 cm³
- mass:53.974 cm³*1.19g/cm³= 64.22906g=0.06422kg
- Embedded energy:0.06422kg x 1800kj/kg=115.6123kJ
+ Volume:176 cm³
+ mass:176 cm³*1.19g/cm³= 209.44g=0.2094kg
+ Embedded energy:0.2094kg x 250kj/kg=62.3084kJ
 
 ## part 3
  Volume:21.281 cm³
@@ -93,9 +93,11 @@
  Embedded energy:0.0186kg x 1800kj/kg=33.6379kJ
  for 2 pcs Embedded energy=33.6379kJx2 = 67.2759kj
 
-## Total embedded energy=9.78kj + 35.28kj + 21.677kj + 13.4573kj + 55.692kJ + 54.0897kj + 12.8819kj + 32.4470kj + 115.6123kJ + 91.1678kj + 67.2759kj
-## 509.3619kj
-![image](https://github.com/user-attachments/assets/ec865b4c-01c4-486c-ba0a-899b077b6836)
+#Nylon rod
+ Volume=3.1102
+## Total embedded energy=9.78kj + 35.28kj + 21.677kj + 13.4573kj + 117.81kJ + 54.0897kj + 12.8819kj + 32.4470kj + 62.3084kJ + 91.1678kj + 67.2759kj
+##  518.175 KJ
+
 
 
  
