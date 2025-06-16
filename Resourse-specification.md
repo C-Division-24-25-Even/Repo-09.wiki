@@ -95,6 +95,7 @@
 
 ## Total embedded energy=9.78kj + 35.28kj + 21.677kj + 13.4573kj + 55.692kJ + 54.0897kj + 12.8819kj + 32.4470kj + 115.6123kJ + 91.1678kj + 67.2759kj
 ## 509.3619kj
+![image](https://github.com/user-attachments/assets/ec865b4c-01c4-486c-ba0a-899b077b6836)
 
 
  
