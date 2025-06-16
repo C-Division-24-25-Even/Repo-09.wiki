@@ -105,6 +105,8 @@
 ![image](https://github.com/user-attachments/assets/b5109e9f-2b44-45f5-8afd-dfd16b579e63)
 
 
- 
+ # Adaptor sizing
+t=7.74kg-cm
+V=12v
 
  
