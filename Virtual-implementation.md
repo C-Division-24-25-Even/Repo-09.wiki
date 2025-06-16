@@ -32,3 +32,8 @@
 
 ## Flow chart
 ![WhatsApp Image 2025-05-12 at 11 37 40_8bb80756](https://github.com/user-attachments/assets/a600b2a9-df3b-4c15-919b-4918ece91282)
+
+## Bill of materials(BOM)
+![WhatsApp Image 2025-06-16 at 00 54 09_59c7db1f](https://github.com/user-attachments/assets/3444730c-997c-4751-9f71-64b4a4984a81)
+![WhatsApp Image 2025-06-16 at 00 54 09_ef192d3c](https://github.com/user-attachments/assets/852f2d48-4eaa-4d57-9441-6c1e2df9f103)
+
