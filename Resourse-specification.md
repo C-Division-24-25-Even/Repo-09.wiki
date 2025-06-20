@@ -107,6 +107,8 @@
 
  # Adaptor sizing
 t=7.74kg-cm
-V=12v
+N=10
+P=2piNT/60
+p=8.11 watts
 
  
